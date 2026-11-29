@@ -30,6 +30,12 @@ I also compared **K-Means, Bisecting K-Means and Gaussian Mixture Models** for p
 
 The linked repository includes the notebooks, results and an explanation of exactly which parts were my work. [Clustering results](https://github.com/RonitBulani/amazon-product-clustering-postgres/blob/main/results/RESULTS.md)
 
+### [UK Procurement Intelligence — BigQuery, dbt and Power BI](https://github.com/RonitBulani/procurement-intelligence)
+
+A project exploring what UK public procurement records can reliably tell us when award data is incomplete. I modelled **50,265 procurement processes and 60,344 award records** in BigQuery using dbt, with a process-level fact table and buyer dimension. I added **13 data tests** and GitHub Actions checks for dbt parsing and SQLFluff linting. The separate Power BI report examines procurement activity and reporting completeness; the raw data import is currently manual.
+
+[SQL models, validation and project notes](https://github.com/RonitBulani/procurement-intelligence)
+
 ## Dissertation with Network Rail
 
 For my MSc dissertation, I worked with **Network Rail** on making it easier to update the deterioration matrices used in drainage asset planning. These matrices estimate how an asset's condition may change over time, and the aim was to make it more practical to recalculate them as new inspection data becomes available.
@@ -42,6 +48,6 @@ The project involved internal industry data, so the full dataset and code are no
 
 ## What I use
 
-I work mainly with **Python, pandas, NumPy, SciPy and SQL/PostgreSQL**. Depending on the project, I've also used **scikit-learn, NetworkX, ChromaDB, FastAPI, React, Docker and GitHub Actions**.
+I work mainly with **Python, pandas, NumPy, SciPy and SQL/PostgreSQL**. I've also built analytical models with **BigQuery, dbt and Power BI**, using SQLFluff and GitHub Actions for project checks. Depending on the project, I've also used **scikit-learn, NetworkX, ChromaDB, FastAPI, React, Docker and GitHub Actions**.
 
 I'm looking for opportunities in the UK where I can work on **AI, data science, analytics or related technical and business problems**.
