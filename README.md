@@ -1,53 +1,59 @@
 # Hi, I'm Ronit
 
-I'm a Lancaster University Data Science graduate based in Manchester. Most of my recent projects have involved Python, machine learning and working out how to make research useful beyond a notebook.
+I'm a Lancaster University Data Science graduate with a background in marketing strategy and performance marketing. I enjoy working through the practical side of data and AI projects: understanding a problem, getting the data into a usable form, testing different approaches and explaining what the results can actually support.
 
-Before my MSc, I worked in marketing strategy and performance marketing. That experience has stayed with me: I like to understand the problem first, choose methods that fit it, and be able to explain what the results actually mean.
+My work spans machine learning, RAG applications, data engineering and analytics. I'm currently looking for opportunities in **data science, AI/ML, analytics and related engineering roles**, primarily across the UK, and I'm open to suitable international opportunities.
 
-## Projects I've worked on
+## Selected projects
 
-### [ParliamentAI — GraphRAG for UK Parliamentary Debates](https://github.com/RonitBulani/graphrag-uk-parliament)
+### [Applied ML Systems — model evaluation and local inference](https://github.com/RonitBulani/applied-ml-systems)
 
-This started as a research project exploring whether a knowledge graph could help retrieve evidence for questions spanning multiple parliamentary speeches. I worked with **39,423 Brexit-related speeches**, built a graph and vector-based retrieval pipeline, and compared GraphRAG with a hybrid RAG baseline on **50 questions**. GraphRAG retrieved a wider range of speakers, although the results were mixed across the other evaluation metrics.
+Two applied ML case studies built around different prediction problems. For **NYC 311**, I trained a classifier to identify requests that took more than 72 hours to close, using chronological development validation and a saved model served locally with **FastAPI and Docker**. The selected model achieved **0.948 ROC-AUC** and **0.812 average precision** on the 2025 development data.
 
-I later turned the research into **ParliamentAI**, a local application built with FastAPI and React. It lets users ask questions, inspect the speeches behind an answer, filter the evidence and save or export conversations. I also added Docker support and GitHub Actions checks.
+For **Olist**, I compared models for ranking retrospectively delivered orders by late-delivery risk, with chronological folds and **MLflow** experiment tracking. The work also includes data checks, calibration diagnostics and an explicit record of why neither model should yet be used for live operational decisions.
 
-[Project and screenshots](https://github.com/RonitBulani/graphrag-uk-parliament) · [v1.0.0 release](https://github.com/RonitBulani/graphrag-uk-parliament/releases/tag/v1.0.0)
+[Code, results and architecture](https://github.com/RonitBulani/applied-ml-systems) · [Evaluation decisions](https://github.com/RonitBulani/applied-ml-systems/blob/main/docs/portfolio_evidence_walkthrough.md)
 
-### [Byzantine-Resilient Communication for Multi-Agent RL](https://github.com/RonitBulani/byzantine-resilient-marl-comms)
+### [ParliamentAI — GraphRAG and full-stack research application](https://github.com/RonitBulani/graphrag-uk-parliament)
 
-This was part of a five-person MSc project on cooperative multi-agent reinforcement learning. We studied what happens when agents rely on messages from other agents and some of those messages are unreliable. I led the **Byzantine attack and communications work**, implementing random-noise, misdirection, spoofing and silence attacks, alongside broadcast, gossip, trimmed-mean and reputation-based communication methods.
+This began as research into whether graph-guided retrieval could help answer questions that draw on several parliamentary speeches. I processed **39,423 Brexit-related speeches**, built a knowledge graph and vector retrieval pipeline, and compared GraphRAG with a hybrid RAG baseline using **50 evaluation questions**. GraphRAG improved speaker diversity, while other evaluation results were mixed.
 
-The wider team evaluated the system over **30,000 episodes**. One interesting finding was how strongly losing messages could affect performance: in the narrow-visibility setting, silence reduced the recorded MAPPO capture rate by **48.3 percentage points** at a 50% Byzantine fraction. The experiment used a shared channel with access to the true target position, so these findings are about robustness to corrupted communication under that setup—not fully local sensing.
+I then developed **ParliamentAI**, a local **FastAPI and React** application for asking questions, examining cited speeches, filtering evidence and saving or exporting research conversations. It includes Docker and automated tests.
 
-The repository contains the communication components I built and links back to the original team project. [Implementation and limitations](https://github.com/RonitBulani/byzantine-resilient-marl-comms/blob/main/docs/IMPLEMENTATION_LIMITATION.md)
+[Application and screenshots](https://github.com/RonitBulani/graphrag-uk-parliament) · [Research results](https://github.com/RonitBulani/graphrag-uk-parliament/blob/main/results/RESULTS.md)
 
-### [Amazon Product Analytics — PostgreSQL and Clustering](https://github.com/RonitBulani/amazon-product-clustering-postgres)
+### [UK Procurement Intelligence — data engineering and reporting](https://github.com/RonitBulani/procurement-intelligence)
 
-In another university group project, I focused on making a large collection of Amazon product and review data easier to explore and analyse. My contribution covered **exploratory data analysis**, looking at missing values, duplicates, pricing, ratings and category patterns, followed by work in **PostgreSQL** to organise users, products and reviews. I wrote queries and added indexes for common lookups and full-text search.
+I used **BigQuery, dbt, Python and Power BI** to analyse UK public procurement data and its reporting gaps. The original work covered **50,265 procurement processes** and **60,344 award records**. With most award amounts missing, I focused on record coverage and data quality rather than reporting an unreliable total spending figure.
 
-I also compared **K-Means, Bisecting K-Means and Gaussian Mixture Models** for product clustering, using text embeddings and numeric features, then explored the groups through dimensionality reduction and visualisations. K-Means gave the strongest results on the recorded internal diagnostics, although the methods used different distance assumptions, so the comparison has limits.
+I later built a separate **OCDS release-processing pilot**, including checks for incremental updates, reproducible data transformations and isolated warehouse validation. The pilot is documented as a controlled engineering workflow, not an unattended production pipeline.
 
-The linked repository includes the notebooks, results and an explanation of exactly which parts were my work. [Clustering results](https://github.com/RonitBulani/amazon-product-clustering-postgres/blob/main/results/RESULTS.md)
+[Pipeline, dashboard and validation](https://github.com/RonitBulani/procurement-intelligence)
 
-### [UK Procurement Intelligence — BigQuery, dbt and Power BI](https://github.com/RonitBulani/procurement-intelligence)
+### [Byzantine-resilient communication for multi-agent RL](https://github.com/RonitBulani/byzantine-resilient-marl-comms)
 
-A project exploring what UK public procurement records can reliably tell us when award data is incomplete. I modelled **50,265 procurement processes and 60,344 award records** in BigQuery using dbt, with a process-level fact table and buyer dimension. I added **13 data tests** and GitHub Actions checks for dbt parsing and SQLFluff linting. The separate Power BI report examines procurement activity and reporting completeness; the raw data import is currently manual.
+In a five-person university project, I led the **Byzantine attacks and communications** work. I implemented four message attacks and communication approaches including broadcast, gossip, trimmed mean and reputation-based aggregation. The team evaluated MAPPO and iPPO in a cooperative pursuit setting. The portfolio extract focuses on my components and documents the experiment's shared-information limitation.
 
-[SQL models, validation and project notes](https://github.com/RonitBulani/procurement-intelligence)
+[My contribution and results](https://github.com/RonitBulani/byzantine-resilient-marl-comms)
 
-## Dissertation with Network Rail
+### [Amazon product analytics — PostgreSQL and clustering](https://github.com/RonitBulani/amazon-product-clustering-postgres)
 
-For my MSc dissertation, I worked with **Network Rail** on making it easier to update the deterioration matrices used in drainage asset planning. These matrices estimate how an asset's condition may change over time, and the aim was to make it more practical to recalculate them as new inspection data becomes available.
+My part of another university group project focused on **exploratory data analysis, PostgreSQL queries and indexing, and unsupervised product clustering**. I compared K-Means, Bisecting K-Means and Gaussian Mixture Models using text and numerical features, and documented the limitations of comparing their clustering diagnostics.
 
-I implemented an established **continuous-time Markov modelling** method in Python and developed a workflow for preparing inspection histories, estimating condition transitions and producing updated matrices. A significant part of the work was checking how reliable those estimates were. I used simulations with known outcomes, tested predictions against later inspection records, and added diagnostics and uncertainty checks.
+[Notebooks and results](https://github.com/RonitBulani/amazon-product-clustering-postgres)
 
-I also investigated how deterioration patterns varied over time, across materials and between structural and service condition. The resulting Python matrices were accepted by Network Rail for integration into its asset-planning workflow.
+## MSc dissertation — Network Rail
 
-The project involved internal industry data, so the full dataset and code are not published here.
+I worked with **Network Rail** to make railway drainage deterioration matrices easier to update as new inspection records become available. I reproduced an established **continuous-time Markov modelling** approach in Python, then built data-preparation, estimation and validation steps around it.
 
-## What I use
+I tested the methodology using simulation, temporal holdout evaluation, diagnostics and uncertainty checks, and explored differences over time, by material and between structural and service condition. The resulting Python matrices were accepted by Network Rail for integration into its asset-planning workflow. The underlying industry data and project code are not public.
 
-I work mainly with **Python, pandas, NumPy, SciPy and SQL/PostgreSQL**. I've also built analytical models with **BigQuery, dbt and Power BI**, using SQLFluff and GitHub Actions for project checks. Depending on the project, I've also used **scikit-learn, NetworkX, ChromaDB, FastAPI, React, Docker and GitHub Actions**.
+## Tools I've worked with
 
-I'm looking for opportunities in the UK where I can work on **AI, data science, analytics or related technical and business problems**.
+**Languages and analysis:** Python, SQL, pandas, NumPy, SciPy, scikit-learn, PostgreSQL
+
+**Data and ML systems:** BigQuery, dbt, Power BI, MLflow, FastAPI, Docker, GitHub Actions
+
+**RAG and applications:** NetworkX, ChromaDB, embeddings, retrieval evaluation, React
+
+My earlier work in marketing strategy and performance marketing also shaped how I approach these projects: I try to connect technical choices to the problem being solved and communicate the trade-offs clearly.
