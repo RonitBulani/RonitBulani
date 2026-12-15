@@ -8,9 +8,11 @@ My work spans machine learning, RAG applications, data engineering and analytics
 
 ### [Applied ML Systems — model evaluation and local inference](https://github.com/RonitBulani/applied-ml-systems)
 
-Two applied ML case studies built around different prediction problems. For **NYC 311**, I trained a classifier to identify requests that took more than 72 hours to close, using chronological development validation and a saved model served locally with **FastAPI and Docker**. The selected model achieved **0.948 ROC-AUC** and **0.812 average precision** on the 2025 development data.
+Three applied ML case studies built around different prediction problems. For **NYC 311**, I trained a classifier to identify requests that took more than 72 hours to close, using chronological development validation and a saved model served locally with **FastAPI and Docker**. The selected model achieved **0.948 ROC-AUC** and **0.812 average precision** on the 2025 development data.
 
-For **Olist**, I compared models for ranking retrospectively delivered orders by late-delivery risk, with chronological folds and **MLflow** experiment tracking. The work also includes data checks, calibration diagnostics and an explicit record of why neither model should yet be used for live operational decisions.
+For **Olist**, I compared models for ranking retrospectively delivered orders by late-delivery risk, with chronological folds and **MLflow** experiment tracking. The work includes data checks, calibration diagnostics and documented limits on operational use.
+
+For **NASA C-MAPSS**, I estimated the remaining operating life of simulated turbofan engines. The model achieved **18.65 cycles MAE**, compared with **34.39 cycles** for the age-based baseline, with equal weighting across the four simulation subsets.
 
 [Code, results and architecture](https://github.com/RonitBulani/applied-ml-systems) · [Evaluation decisions](https://github.com/RonitBulani/applied-ml-systems/blob/main/docs/portfolio_evidence_walkthrough.md)
 
